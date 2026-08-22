@@ -1,0 +1,1071 @@
+/* =====================================================
+   RESET
+   ===================================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+
+html {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+}
+
+
+body {
+  margin: 0;
+  padding: 0;
+
+  min-height: 100vh;
+
+  font-family:
+    Tahoma,
+    Arial,
+    sans-serif;
+
+  color: #5f2941;
+
+  background:
+    linear-gradient(
+      145deg,
+      #fff4f8,
+      #ffd9e7 48%,
+      #fff0f5
+    );
+
+  overflow-x: hidden;
+}
+
+
+button,
+input {
+  font: inherit;
+}
+
+
+button {
+  cursor: pointer;
+}
+
+
+/* =====================================================
+   مهم جدًا
+   إصلاح مشكلة الشاشة الفاضية
+   ===================================================== */
+
+[hidden] {
+  display: none !important;
+}
+
+
+/* =====================================================
+   APP
+   ===================================================== */
+
+.app {
+  width: 100%;
+  max-width: 540px;
+
+  min-height: 100vh;
+
+  margin: 0 auto;
+
+  padding:
+    12px
+    13px
+    30px;
+
+  position: relative;
+
+  z-index: 2;
+}
+
+
+/* =====================================================
+   شاشة الباسورد
+   ===================================================== */
+
+.lock-screen {
+
+  width: 100%;
+
+  min-height: 100vh;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding: 20px 0;
+}
+
+
+.lock-card {
+
+  width: 100%;
+
+  max-width: 460px;
+
+  text-align: center;
+
+  background:
+    rgba(255, 181, 210, 0.43);
+
+  border-radius: 36px;
+
+  padding:
+    42px
+    23px
+    30px;
+
+  box-shadow:
+    0 20px 60px
+    rgba(115, 45, 75, 0.16);
+
+  backdrop-filter: blur(10px);
+
+  position: relative;
+}
+
+
+.profile {
+
+  width: 110px;
+
+  height: 110px;
+
+  border-radius: 50%;
+
+  object-fit: cover;
+
+  border:
+    6px solid
+    #ffdce9;
+
+  box-shadow:
+    0 7px 22px
+    rgba(95, 35, 65, 0.25);
+
+  margin-top: -72px;
+
+  background: #fff;
+}
+
+
+.tiny-heart {
+
+  position: absolute;
+
+  right: 30px;
+
+  top: 80px;
+
+  font-size: 25px;
+}
+
+
+h1 {
+
+  font-size: 30px;
+
+  margin:
+    22px 0
+    7px;
+
+  color: #762849;
+}
+
+
+.lock-card > p {
+
+  font-size: 18px;
+
+  line-height: 1.8;
+
+  margin:
+    0 0
+    27px;
+}
+
+
+label {
+
+  display: block;
+
+  text-align: right;
+
+  font-weight: bold;
+
+  margin:
+    0 10px
+    7px;
+}
+
+
+#passwordInput {
+
+  width: 100%;
+
+  height: 58px;
+
+  border:
+    2px solid
+    #e8b5c9;
+
+  border-radius: 18px;
+
+  background: #fffafb;
+
+  text-align: center;
+
+  outline: none;
+
+  color: #63263f;
+
+  font-size: 20px;
+}
+
+
+#passwordInput:focus {
+
+  border-color: #cf6b91;
+
+  box-shadow:
+    0 0 0 4px
+    rgba(207, 107, 145, 0.12);
+}
+
+
+.main-btn {
+
+  width: 100%;
+
+  height: 59px;
+
+  margin-top: 18px;
+
+  border: 0;
+
+  border-radius: 19px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #f295b8,
+      #df6d9a
+    );
+
+  color: #fff;
+
+  font-weight: 900;
+
+  font-size: 20px;
+
+  box-shadow:
+    0 10px 25px
+    rgba(210, 80, 130, 0.24);
+}
+
+
+.wrong {
+
+  height: 20px;
+
+  color: #b32958;
+
+  font-size: 14px;
+
+  margin-top: 9px;
+}
+
+
+/* =====================================================
+   حركة فتح الباسورد
+   ===================================================== */
+
+.unlocking {
+
+  animation:
+    unlock 0.4s
+    forwards;
+}
+
+
+@keyframes unlock {
+
+  to {
+
+    opacity: 0;
+
+    transform:
+      scale(0.96);
+
+  }
+}
+
+
+/* =====================================================
+   شاشة القصة
+   ===================================================== */
+
+.story {
+
+  width: 100%;
+
+  min-height: 100vh;
+
+  padding-bottom: 30px;
+}
+
+
+.story.show {
+
+  animation:
+    appear 0.5s
+    ease;
+}
+
+
+@keyframes appear {
+
+  from {
+
+    opacity: 0;
+
+    transform:
+      translateY(10px);
+
+  }
+
+  to {
+
+    opacity: 1;
+
+    transform:
+      translateY(0);
+
+  }
+}
+
+
+/* =====================================================
+   Header
+   ===================================================== */
+
+.top {
+
+  width: 100%;
+
+  display: flex;
+
+  justify-content:
+    space-between;
+
+  align-items: center;
+
+  padding:
+    3px
+    8px
+    12px;
+
+  color: #a34d6c;
+
+  font-weight: bold;
+}
+
+
+/* =====================================================
+   MEDIA
+   ===================================================== */
+
+.media-frame {
+
+  width: 100%;
+
+  height: 55vh;
+
+  min-height: 360px;
+
+  max-height: 560px;
+
+  border-radius: 28px;
+
+  overflow: hidden;
+
+  position: relative;
+
+  background:
+    #f6dbe5;
+
+  box-shadow:
+    0 15px 45px
+    rgba(105, 38, 68, 0.16);
+}
+
+
+#mediaLayer {
+
+  position: absolute;
+
+  inset: 0;
+
+  width: 100%;
+
+  height: 100%;
+}
+
+
+.media-item {
+
+  position: absolute;
+
+  inset: 0;
+
+  width: 100%;
+
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+
+  opacity: 0;
+
+  transform:
+    scale(1.03);
+
+  transition:
+    opacity 0.45s ease,
+    transform 0.7s ease;
+}
+
+
+.media-item.active {
+
+  opacity: 1;
+
+  transform:
+    scale(1);
+}
+
+
+.media-shade {
+
+  position: absolute;
+
+  inset: 0;
+
+  pointer-events: none;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(20, 0, 10, 0.03),
+      rgba(20, 0, 10, 0.08) 55%,
+      rgba(20, 0, 10, 0.42)
+    );
+}
+
+
+.floating-name {
+
+  position: absolute;
+
+  left: 18px;
+
+  top: 17px;
+
+  z-index: 5;
+
+  background:
+    rgba(255,255,255,0.82);
+
+  padding:
+    8px
+    14px;
+
+  border-radius: 30px;
+
+  color: #9d365f;
+
+  font-weight: 900;
+
+  backdrop-filter:
+    blur(8px);
+}
+
+
+.no-media {
+
+  width: 100%;
+
+  height: 100%;
+
+  display: grid;
+
+  place-items: center;
+
+  font-size: 70px;
+}
+
+
+/* =====================================================
+   الكلام
+   ===================================================== */
+
+.story-card {
+
+  background:
+    rgba(255,255,255,0.96);
+
+  border-radius: 28px;
+
+  margin-top: -25px;
+
+  position: relative;
+
+  z-index: 10;
+
+  padding:
+    27px
+    21px
+    20px;
+
+  box-shadow:
+    0 13px 35px
+    rgba(103, 37, 66, 0.14);
+
+  min-height: 185px;
+}
+
+
+.typing {
+
+  font-size: 20px;
+
+  line-height: 2;
+
+  text-align: center;
+
+  white-space: pre-line;
+
+  color: #65263f;
+
+  min-height: 105px;
+}
+
+
+/* =====================================================
+   NEXT
+   ===================================================== */
+
+.next-btn {
+
+  display: block;
+
+  margin:
+    18px auto
+    0;
+
+  border: 0;
+
+  border-radius: 18px;
+
+  padding:
+    13px
+    40px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #f293b7,
+      #dd6b98
+    );
+
+  color: #fff;
+
+  font-weight: 900;
+
+  font-size: 18px;
+
+  box-shadow:
+    0 8px 20px
+    rgba(210, 82, 130, 0.22);
+
+  transition:
+    transform 0.2s ease;
+}
+
+
+.next-btn:hover {
+
+  transform:
+    translateY(-2px);
+}
+
+
+.next-btn:active {
+
+  transform:
+    scale(0.96);
+}
+
+
+/* =====================================================
+   معلومات التواريخ
+   ===================================================== */
+
+.info-card,
+.counter-card {
+
+  background:
+    rgba(255,255,255,0.91);
+
+  border-radius: 25px;
+
+  margin-top: 17px;
+
+  padding: 17px;
+
+  box-shadow:
+    0 10px 30px
+    rgba(103,37,66,0.1);
+}
+
+
+.info-row {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  gap: 7px;
+}
+
+
+.info-row > div {
+
+  background:
+    #fff1f6;
+
+  border:
+    1px solid
+    #f1d3df;
+
+  border-radius: 16px;
+
+  padding:
+    11px 5px;
+
+  text-align: center;
+}
+
+
+.info-row b {
+
+  display: block;
+
+  color: #a93661;
+
+  font-size: 15px;
+
+  direction: ltr;
+}
+
+
+.info-row small {
+
+  display: block;
+
+  margin-top: 6px;
+
+  font-size: 11px;
+
+  line-height: 1.4;
+}
+
+
+/* =====================================================
+   العداد
+   ===================================================== */
+
+.counter-card {
+
+  text-align: center;
+}
+
+
+.counter-card h3 {
+
+  margin:
+    0 0
+    13px;
+
+  color: #a3355e;
+}
+
+
+.counter-grid {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, 1fr);
+
+  gap: 7px;
+
+  direction: ltr;
+}
+
+
+.counter-grid > div {
+
+  background:
+    #fff0f5;
+
+  border-radius: 15px;
+
+  padding:
+    10px 3px;
+}
+
+
+.counter-grid strong {
+
+  display: block;
+
+  color: #b13a66;
+
+  font-size: 24px;
+}
+
+
+.counter-grid small {
+
+  font-size: 11px;
+
+  color: #8c6675;
+}
+
+
+/* =====================================================
+   الأغنية
+   ===================================================== */
+
+.music-player {
+
+  display: flex;
+
+  direction: ltr;
+
+  align-items: center;
+
+  gap: 11px;
+
+  background:
+    rgba(255,255,255,0.94);
+
+  border-radius: 23px;
+
+  margin-top: 17px;
+
+  padding: 11px;
+
+  box-shadow:
+    0 10px 30px
+    rgba(103,37,66,0.11);
+}
+
+
+.music-player > img {
+
+  width: 53px;
+
+  height: 53px;
+
+  border-radius: 50%;
+
+  object-fit: cover;
+
+  flex-shrink: 0;
+}
+
+
+.music-main {
+
+  flex: 1;
+
+  min-width: 0;
+}
+
+
+.music-title {
+
+  text-align: left;
+
+  direction: rtl;
+
+  font-weight: bold;
+
+  font-size: 14px;
+
+  margin-bottom: 6px;
+}
+
+
+.progress {
+
+  height: 5px;
+
+  background:
+    #efd8e1;
+
+  border-radius: 8px;
+
+  overflow: hidden;
+}
+
+
+.progress span {
+
+  display: block;
+
+  width: 0;
+
+  height: 100%;
+
+  background:
+    #df6d99;
+}
+
+
+.times {
+
+  display: flex;
+
+  justify-content:
+    space-between;
+
+  color: #94727f;
+
+  font-size: 10px;
+
+  margin-top: 4px;
+}
+
+
+.play-btn {
+
+  border: 0;
+
+  width: 44px;
+
+  height: 44px;
+
+  border-radius: 50%;
+
+  background:
+    #ed84ab;
+
+  color: white;
+
+  font-weight: bold;
+
+  flex-shrink: 0;
+}
+
+
+/* =====================================================
+   Footer
+   ===================================================== */
+
+footer {
+
+  text-align: center;
+
+  color: #9d7181;
+
+  font-size: 12px;
+
+  padding-top: 15px;
+}
+
+
+/* =====================================================
+   القلوب
+   ===================================================== */
+
+#hearts {
+
+  position: fixed;
+
+  inset: 0;
+
+  width: 100%;
+
+  height: 100%;
+
+  pointer-events: none;
+
+  overflow: hidden;
+
+  z-index: 1;
+}
+
+
+#hearts span {
+
+  position: absolute;
+
+  opacity: 0.55;
+
+  animation:
+    float 6s
+    ease-in-out
+    infinite;
+}
+
+
+.hearts-hidden {
+
+  display: none !important;
+}
+
+
+@keyframes float {
+
+  0%,
+  100% {
+
+    transform:
+      translateY(0)
+      rotate(-8deg);
+
+  }
+
+  50% {
+
+    transform:
+      translateY(-24px)
+      rotate(8deg);
+
+  }
+}
+
+
+/* =====================================================
+   SHAKE
+   ===================================================== */
+
+.shake {
+
+  animation:
+    shake 0.45s;
+}
+
+
+@keyframes shake {
+
+  25% {
+
+    transform:
+      translateX(7px);
+
+  }
+
+  50% {
+
+    transform:
+      translateX(-7px);
+
+  }
+
+  75% {
+
+    transform:
+      translateX(5px);
+
+  }
+
+}
+
+
+/* =====================================================
+   الموبايل
+   ===================================================== */
+
+@media (max-width: 390px) {
+
+  .app {
+
+    padding:
+      10px
+      10px
+      25px;
+  }
+
+
+  .media-frame {
+
+    min-height: 330px;
+
+    height: 52vh;
+  }
+
+
+  .typing {
+
+    font-size: 18px;
+
+    line-height: 1.9;
+  }
+
+
+  .info-row small {
+
+    font-size: 10px;
+  }
+
+
+  .counter-grid strong {
+
+    font-size: 21px;
+  }
+
+}
+
+
+/* =====================================================
+   شاشات صغيرة جدًا
+   ===================================================== */
+
+@media (max-height: 700px) {
+
+  .lock-screen {
+
+    min-height: 100vh;
+
+    padding-top: 65px;
+
+    padding-bottom: 25px;
+  }
+
+
+  .lock-card {
+
+    padding-top: 35px;
+  }
+
+
+  .profile {
+
+    width: 90px;
+
+    height: 90px;
+  }
+
+}

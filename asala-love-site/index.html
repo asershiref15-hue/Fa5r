@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+  >
+
+  <meta
+    name="theme-color"
+    content="#ffdce9"
+  >
+
+  <title>إلى اصالة ❤️</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+  <!-- القلوب -->
+  <div id="hearts"></div>
+
+
+  <main class="app">
+
+
+    <!-- =========================================
+         شاشة الباسورد
+         ========================================= -->
+
+    <section id="lockScreen" class="screen lock-screen">
+
+      <div class="lock-card">
+
+        <img
+          id="profileImage"
+          class="profile"
+          src="assets/photo1.jpg"
+          alt="اصالة"
+        >
+
+        <div class="tiny-heart">
+          ❤️
+        </div>
+
+        <h1 id="lockTitle">
+          جاهزة للمفاجأة؟ 😉❤️
+        </h1>
+
+        <p id="lockSubtitle">
+          كل اللي بينا مستنيكي هنا... افتحيه لو قلبك جاهز 😍
+        </p>
+
+        <label for="passwordInput">
+          Password
+        </label>
+
+        <input
+          id="passwordInput"
+          type="password"
+          placeholder="password"
+          autocomplete="off"
+        >
+
+        <button
+          id="unlockBtn"
+          class="main-btn"
+          type="button"
+        >
+          💕 Unlock 💕
+        </button>
+
+        <div id="wrongPassword" class="wrong"></div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- =========================================
+         شاشة القصة
+         ========================================= -->
+
+    <section id="storyScreen" class="story" hidden>
+
+      <header class="top">
+
+        <span id="slideCounter">
+          1 / 5
+        </span>
+
+        <span id="personName">
+          اصالة ❤️
+        </span>
+
+      </header>
+
+
+      <!-- الصورة / الفيديو -->
+
+      <div class="media-frame">
+
+        <div id="mediaLayer"></div>
+
+        <div class="media-shade"></div>
+
+        <div
+          class="floating-name"
+          id="floatingName"
+        >
+          اصالة
+        </div>
+
+      </div>
+
+
+      <!-- الكلام -->
+
+      <article class="story-card">
+
+        <div
+          id="storyText"
+          class="typing"
+        ></div>
+
+        <button
+          id="nextBtn"
+          class="next-btn"
+          type="button"
+          hidden
+        >
+          Next ❤️
+        </button>
+
+      </article>
+
+
+      <!-- معلومات التاريخ -->
+
+      <section
+        id="infoCard"
+        class="info-card"
+        hidden
+      >
+
+        <div class="info-row">
+
+          <div>
+
+            <b id="birthDate"></b>
+
+            <small>
+              تاريخ ميلادك 🎂
+            </small>
+
+          </div>
+
+          <div>
+
+            <b id="loveDate"></b>
+
+            <small>
+              اول مرة قلتلك بحبك ❤️
+            </small>
+
+          </div>
+
+          <div>
+
+            <b id="relationshipDate"></b>
+
+            <small>
+              يوم ما ارتبطنا 💕
+            </small>
+
+          </div>
+
+        </div>
+
+      </section>
+
+
+      <!-- العداد -->
+
+      <section
+        id="counterCard"
+        class="counter-card"
+        hidden
+      >
+
+        <h3>
+          من يوم ما ارتبطنا 💗
+        </h3>
+
+        <div class="counter-grid">
+
+          <div>
+            <strong id="days">0</strong>
+            <small>يوم</small>
+          </div>
+
+          <div>
+            <strong id="hours">0</strong>
+            <small>ساعة</small>
+          </div>
+
+          <div>
+            <strong id="minutes">0</strong>
+            <small>دقيقة</small>
+          </div>
+
+          <div>
+            <strong id="seconds">0</strong>
+            <small>ثانية</small>
+          </div>
+
+        </div>
+
+      </section>
+
+
+      <!-- مشغل الأغنية -->
+
+      <div class="music-player">
+
+        <img
+          id="musicImage"
+          src="assets/photo1.jpg"
+          alt="اصالة"
+        >
+
+        <div class="music-main">
+
+          <div
+            id="musicTitle"
+            class="music-title"
+          >
+            اغنيتنا انا وانتي ❤️
+          </div>
+
+          <div class="progress">
+            <span id="progress"></span>
+          </div>
+
+          <div class="times">
+
+            <span id="currentTime">
+              0:00
+            </span>
+
+            <span id="duration">
+              0:00
+            </span>
+
+          </div>
+
+        </div>
+
+        <button
+          id="playBtn"
+          class="play-btn"
+          type="button"
+        >
+          ▶
+        </button>
+
+      </div>
+
+
+      <footer id="footerText">
+        الى اصالة... بكل الحب ❤️
+      </footer>
+
+    </section>
+
+  </main>
+
+
+  <!-- الأغنية -->
+
+  <audio
+    id="audio"
+    preload="auto"
+  ></audio>
+
+
+  <!-- الملفات -->
+
+  <script src="config.js"></script>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
